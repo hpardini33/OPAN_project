@@ -16,6 +16,7 @@ def load():
 m = load()
 kpis = m[m["metric"] == "kpi"]
 ranking = m[m["metric"] == "ranking"][["label", "value"]]
+ranking["label"] = ranking["label"].str.split().str[:2].str.join(" ")
 trend = m[m["metric"] == "trend"][["label", "value"]]
 
 # Headline KPIs: one card per kpi row in metrics.csv
