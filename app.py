@@ -52,12 +52,12 @@ st.markdown(
    overtime than the average driver at the other depots, so coaching individuals will not fix it.
    *Success: weekly overtime cost per depot tracked here; share of routes finishing past plan falls.
    Owner: COO / operations analyst, weekly.*
-3. **Cut failed first attempts for residential and same-day customers.** Redeliveries cost an estimated
-   $36,841 in March, about twice the overtime bill, and residential customers carry 69.6% of it.
-   Residential same-day fails 38.2% of first attempts against 17.5% company-wide.
-   *Success: residential first-attempt failure rate falls toward the 17.5% company rate.*
-4. **Write a weather-day playbook.** The failure rate holds at 13-22% on 27 of 30 days but jumps to
-   28-31% on the three weather days (Mar 12, 20, 21). *Success: failure rate on weather days stays
-   under 20%.*
+3. 3. **Text residential customers on delivery day.** Residential customers carry 69.6% of an estimated
+   $36,841 in March redelivery cost, and residential same-day fails 38.2% of first attempts. Offer a
+   reschedule or safe-place option, starting with same-day orders. *Success: residential same-day failure
+   rate falls from 38.2% toward the 17.5% company rate. Owner: customer experience lead; pilot at D05 in April.*
+4. **Plan differently on storm days.** Mar 12, 20 and 21 were the three worst failure days (28–31%) and
+   the three costliest overtime days. On forecast storm days, cut planned stops and message customers the
+   day before. *Success: weather-day failure rate below 20%. Owner: network operations director, within 30 days.*
 """
 )
