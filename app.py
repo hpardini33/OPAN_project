@@ -52,7 +52,7 @@ st.markdown(
    overtime than the average driver at the other depots, so coaching individuals will not fix it.
    *Success: weekly overtime cost per depot tracked here; share of routes finishing past plan falls.
    Owner: COO / operations analyst, weekly.*
-3. 3. **Text residential customers on delivery day.** Residential customers carry 69.6% of an estimated
+3. **Text residential customers on delivery day.** Residential customers carry 69.6% of an estimated
    $36,841 in March redelivery cost, and residential same-day fails 38.2% of first attempts. Offer a
    reschedule or safe-place option, starting with same-day orders. *Success: residential same-day failure
    rate falls from 38.2% toward the 17.5% company rate. Owner: customer experience lead; pilot at D05 in April.*
