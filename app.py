@@ -4,7 +4,7 @@ import streamlit as st
 st.set_page_config(page_title="Team 7 - Last-Mile Overtime Dashboard", layout="wide")
 st.title("Where our extra delivery cost comes from: overtime at D03 and D05, and failed first attempts")
 st.caption("Team 7 (Hollie Pardini, Nicolas Nadal) · OPAN 3257 Track D · "
-           "Data: OPAN 3257 Track D synthetic last-mile delivery dataset (Mar 2026), course-provided on Canvas, Georgetown University. "
+           "Data: OPAN 3257 Track D last-mile delivery dataset"
            "Every number below comes from a query in our Colab notebook.")
 
 
